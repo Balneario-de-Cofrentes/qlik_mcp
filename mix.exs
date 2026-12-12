@@ -90,14 +90,6 @@ defmodule QlikMCP.MixProject do
   # suite en rojo cuando vence, para actualizar el paquete o renovarla con
   # un motivo nuevo.
   def advisory_exceptions do
-    [
-      %{
-        id: "GHSA-w4f7-4cxr-rv3c",
-        package: "gun",
-        until: ~D[2026-12-05],
-        reason:
-          "hex.pm no da ninguna versión de gun como arreglada (cowlib 2.22.0 arregla el origen, EEF-CVE-2026-43966, y ya está en el lock); gun llega vía qlik_elixir y nunca envía cabeceras estructuradas construidas con datos de usuario."
-      }
-    ]
+    []
   end
 end
